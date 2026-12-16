@@ -1,6 +1,10 @@
+<p align="center">
+  <img src="docs/hero.png" alt="GESSEG Colombia: company website the client edits without a developer" width="100%">
+</p>
+
 # GESSEG Colombia: company website that the client edits without a developer
 
-Built for a real client: GESSEG Colombia S.A.S, an occupational health and safety (SST) consultancy that helps Colombian companies meet the legal requirements of their SG-SST.
+Built for a real client: GESSEG Colombia S.A.S, an occupational health and safety (SST) consultancy that helps Colombian companies meet the legal requirements of their SG-SST. The site is live at [gessegcolombia.com](https://gessegcolombia.com).
 
 ## The problem
 
